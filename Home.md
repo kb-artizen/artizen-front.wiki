@@ -6,3 +6,6 @@ npm i react-minimal-side-navigation
 
 ### Swiper
 npm install swiper
+
+### Axios
+npm install axios
