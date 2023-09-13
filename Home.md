@@ -11,3 +11,6 @@ npm install swiper
 
 ### Axios
 npm install axios
+
+### react-fullpage
+npm i react-full-page
