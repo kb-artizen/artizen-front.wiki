@@ -1,5 +1,6 @@
 ### MUI 
 npm install @mui/material @emotion/react @emotion/styled
+npm install @mui/lab
 
 ### Navigation
 npm i react-minimal-side-navigation
