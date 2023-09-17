@@ -14,3 +14,6 @@ npm install axios
 
 ### react-fullpage
 npm i @fullpage/react-fullpage
+
+### alert 창
+npm install sweetalert2
