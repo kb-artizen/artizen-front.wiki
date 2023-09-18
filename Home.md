@@ -17,3 +17,7 @@ npm i @fullpage/react-fullpage
 
 ### alert 창
 npm install sweetalert2
+
+npm install react react-router-dom styled-components dayjs @mui/x-date-pickers @mui/joy axios @mui/material @mui/x-data-grid 
+
+npm install react-calendar
