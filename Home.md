@@ -30,3 +30,6 @@ npm install react-share --save
 
 ### 무한스크롤
 npm i react-intersection-observer
+
+### 애니메이션
+npm install gsap
